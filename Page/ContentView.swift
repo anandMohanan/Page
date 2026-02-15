@@ -1,24 +1,26 @@
-//
-//  ContentView.swift
-//  Page
-//
-//  Created by Anand Mohanan on 13/02/26.
-//
-
 import SwiftUI
+import SwiftData
 
 struct ContentView: View {
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
+        TabView {
+            NavigationStack {
+                HomeView().navigationTitle("Shelf").navigationBarTitleDisplayMode(.large)
+            }
+            .tabItem {
+                Label("Books", systemImage: "book.fill")
+            }
+
+            CollectionsView()
+                .tabItem {
+                    Label("Collections", systemImage: "folder.fill")
+                }
         }
-        .padding()
+        .tint(Color.appPrimaryAccent)
     }
 }
 
 #Preview {
     ContentView()
+        .modelContainer(for: [PDFDocument.self, Collection.self], inMemory: true)
 }

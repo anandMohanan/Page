@@ -1,11 +1,5 @@
-//
-//  PageApp.swift
-//  Page
-//
-//  Created by Anand Mohanan on 13/02/26.
-//
-
 import SwiftUI
+import SwiftData
 
 @main
 struct PageApp: App {
@@ -13,5 +7,6 @@ struct PageApp: App {
         WindowGroup {
             ContentView()
         }
+        .modelContainer(for: [PDFDocument.self, Collection.self])
     }
 }
