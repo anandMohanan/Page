@@ -1,0 +1,28 @@
+# PDF/Documents
+*.pdf
+*.docx
+*.doc
+*.xlsx
+*.xls
+*.pptx
+*.ppt
+
+# macOS
+.DS_Store
+*.swp
+
+# Xcode
+*.xcuserstate
+xcuserdata/
+*.xcworkspace/xcuserdata/
+
+# Build
+build/
+DerivedData/
+
+# OpenCode
+.agents/
+.opencode/
+
+# Misc
+screencapture*.pdf

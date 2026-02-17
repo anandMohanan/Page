@@ -88,16 +88,6 @@ struct HomeView: View {
             .padding(.vertical, 16)
         }
         .background(Color.appBackground)
-        .toolbar {
-            ToolbarItem(placement: .topBarTrailing) {
-                Button {
-                    showDocumentPicker = true
-                } label: {
-                    Image(systemName: "plus")
-                        .fontWeight(.medium)
-                }
-            }
-        }
     }
 
     private func importDocument(from url: URL) {
@@ -123,7 +113,8 @@ struct HomeView: View {
 
         let sampleFiles = [
             ("Graylark-Report-2026-02-09", "pdf"),
-            ("Anand Mohanan (2) - evaluation sheet", "docx")
+            ("stranger", "pdf"),
+            ("white-nights", "pdf")
         ]
 
         for (name, ext) in sampleFiles {
